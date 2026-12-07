@@ -94,6 +94,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:address-card-filled */
     case AddressCardFilled = 'reicon:address-card-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:adobe */
+    case Adobe = 'reicon:adobe';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:airdrop */
     case Airdrop = 'reicon:airdrop';
 
@@ -421,6 +424,15 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:align-vertically-filled */
     case AlignVerticallyFilled = 'reicon:align-vertically-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:amazon */
+    case Amazon = 'reicon:amazon';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:amazon-web-services */
+    case AmazonWebServices = 'reicon:amazon-web-services';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:american-express */
+    case AmericanExpress = 'reicon:american-express';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:anchor */
     case Anchor = 'reicon:anchor';
 
@@ -523,6 +535,12 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:angles-right2-filled */
     case AnglesRight2Filled = 'reicon:angles-right2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:apple */
+    case Apple = 'reicon:apple';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:apple-pay */
+    case ApplePay = 'reicon:apple-pay';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:aquarius */
     case Aquarius = 'reicon:aquarius';
 
@@ -541,10 +559,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:archive */
     case Archive = 'reicon:archive';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:archive-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:archive-2
+     */
     case Archive_2 = 'reicon:archive-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:archive-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:archive-2-filled
+     */
     case Archive_2Filled = 'reicon:archive-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:archive-add */
@@ -739,16 +763,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down */
     case ArrowDown = 'reicon:arrow-down';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-2
+     */
     case ArrowDown_2 = 'reicon:arrow-down-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-2-filled
+     */
     case ArrowDown_2Filled = 'reicon:arrow-down-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-3
+     */
     case ArrowDown_3 = 'reicon:arrow-down-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-3-filled
+     */
     case ArrowDown_3Filled = 'reicon:arrow-down-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-down-circle */
@@ -832,16 +868,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left */
     case ArrowLeft = 'reicon:arrow-left';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-2
+     */
     case ArrowLeft_2 = 'reicon:arrow-left-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-2-filled
+     */
     case ArrowLeft_2Filled = 'reicon:arrow-left-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-3
+     */
     case ArrowLeft_3 = 'reicon:arrow-left-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-3-filled
+     */
     case ArrowLeft_3Filled = 'reicon:arrow-left-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-left-circle */
@@ -910,16 +958,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right */
     case ArrowRight = 'reicon:arrow-right';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-2
+     */
     case ArrowRight_2 = 'reicon:arrow-right-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-2-filled
+     */
     case ArrowRight_2Filled = 'reicon:arrow-right-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-3
+     */
     case ArrowRight_3 = 'reicon:arrow-right-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-3-filled
+     */
     case ArrowRight_3Filled = 'reicon:arrow-right-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-right-circle */
@@ -1066,16 +1126,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up */
     case ArrowUp = 'reicon:arrow-up';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-2
+     */
     case ArrowUp_2 = 'reicon:arrow-up-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-2-filled
+     */
     case ArrowUp_2Filled = 'reicon:arrow-up-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-3
+     */
     case ArrowUp_3 = 'reicon:arrow-up-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-3-filled
+     */
     case ArrowUp_3Filled = 'reicon:arrow-up-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:arrow-up-circle */
@@ -1387,10 +1459,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bag */
     case Bag = 'reicon:bag';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:bag-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:bag-2
+     */
     case Bag_2 = 'reicon:bag-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:bag-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:bag-2-filled
+     */
     case Bag_2Filled = 'reicon:bag-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bag-check */
@@ -1801,6 +1879,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bed-filled */
     case BedFilled = 'reicon:bed-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:behance */
+    case Behance = 'reicon:behance';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bell */
     case Bell = 'reicon:bell';
 
@@ -1918,6 +1999,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bill4-filled */
     case Bill4Filled = 'reicon:bill4-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:bitbucket */
+    case Bitbucket = 'reicon:bitbucket';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bitcoin */
     case Bitcoin = 'reicon:bitcoin';
 
@@ -1986,6 +2070,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:blend2-filled */
     case Blend2Filled = 'reicon:blend2-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:bluesky */
+    case Bluesky = 'reicon:bluesky';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bluetooth */
     case Bluetooth = 'reicon:bluetooth';
@@ -2230,10 +2317,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:book */
     case Book = 'reicon:book';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:book-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:book-2
+     */
     case Book_2 = 'reicon:book-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:book-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:book-2-filled
+     */
     case Book_2Filled = 'reicon:book-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:book-bookmark */
@@ -2311,10 +2404,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bookmark */
     case Bookmark = 'reicon:bookmark';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:bookmark-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:bookmark-2
+     */
     case Bookmark_2 = 'reicon:bookmark-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:bookmark-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:bookmark-2-filled
+     */
     case Bookmark_2Filled = 'reicon:bookmark-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:bookmark-add */
@@ -2443,16 +2542,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:box */
     case Box = 'reicon:box';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:box-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:box-2
+     */
     case Box_2 = 'reicon:box-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:box-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:box-2-filled
+     */
     case Box_2Filled = 'reicon:box-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:box-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:box-3
+     */
     case Box_3 = 'reicon:box-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:box-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:box-3-filled
+     */
     case Box_3Filled = 'reicon:box-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:box-add */
@@ -2758,10 +2869,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:buildings */
     case Buildings = 'reicon:buildings';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:buildings-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:buildings-2
+     */
     case Buildings_2 = 'reicon:buildings-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:buildings-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:buildings-2-filled
+     */
     case Buildings_2Filled = 'reicon:buildings-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:buildings-duotone */
@@ -2902,10 +3019,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:calendar */
     case Calendar = 'reicon:calendar';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:calendar-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:calendar-2
+     */
     case Calendar_2 = 'reicon:calendar-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:calendar-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:calendar-2-filled
+     */
     case Calendar_2Filled = 'reicon:calendar-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:calendar-add */
@@ -3676,10 +3799,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:chart */
     case Chart = 'reicon:chart';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:chart-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:chart-2
+     */
     case Chart_2 = 'reicon:chart-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:chart-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:chart-2-filled
+     */
     case Chart_2Filled = 'reicon:chart-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:chart-bar */
@@ -4426,6 +4555,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:clapperboard-text-filled */
     case ClapperboardTextFilled = 'reicon:clapperboard-text-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:claude */
+    case Claude = 'reicon:claude';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:clipboard */
     case Clipboard = 'reicon:clipboard';
 
@@ -4876,6 +5008,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:cloud3-filled */
     case Cloud3Filled = 'reicon:cloud3-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:cloudflare */
+    case Cloudflare = 'reicon:cloudflare';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:clouds */
     case Clouds = 'reicon:clouds';
 
@@ -4888,10 +5023,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:code */
     case Code = 'reicon:code';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:code-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:code-2
+     */
     case Code_2 = 'reicon:code-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:code-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:code-2-filled
+     */
     case Code_2Filled = 'reicon:code-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:code-circle */
@@ -5380,10 +5521,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:crown */
     case Crown = 'reicon:crown';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:crown-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:crown-2
+     */
     case Crown_2 = 'reicon:crown-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:crown-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:crown-2-filled
+     */
     case Crown_2Filled = 'reicon:crown-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:crown-duotone */
@@ -5430,6 +5577,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:cryptography-filled */
     case CryptographyFilled = 'reicon:cryptography-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:css */
+    case Css = 'reicon:css';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:cup */
     case Cup = 'reicon:cup';
@@ -5779,6 +5929,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:directbox-send-filled */
     case DirectboxSendFilled = 'reicon:directbox-send-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:discord */
+    case Discord = 'reicon:discord';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:discount-circle */
     case DiscountCircle = 'reicon:discount-circle';
 
@@ -5874,6 +6027,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:doc2-filled */
     case Doc2Filled = 'reicon:doc2-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:docker */
+    case Docker = 'reicon:docker';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:docs */
     case Docs = 'reicon:docs';
@@ -6126,6 +6282,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:draw-compass-filled */
     case DrawCompassFilled = 'reicon:draw-compass-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:dribbble */
+    case Dribbble = 'reicon:dribbble';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:driver */
     case Driver = 'reicon:driver';
@@ -6853,6 +7012,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:face-smile2-filled */
     case FaceSmile2Filled = 'reicon:face-smile2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:facebook */
+    case Facebook = 'reicon:facebook';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:facial-recognition */
     case FacialRecognition = 'reicon:facial-recognition';
 
@@ -6937,7 +7099,10 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:figma-file-filled */
     case FigmaFileFilled = 'reicon:figma-file-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:figma-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:figma-filled
+     */
     case FigmaFilled = 'reicon:figma-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:file */
@@ -7198,6 +7363,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:fire2-filled */
     case Fire2Filled = 'reicon:fire2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:firebase */
+    case Firebase = 'reicon:firebase';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:firstline */
     case Firstline = 'reicon:firstline';
 
@@ -7207,10 +7375,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:flag */
     case Flag = 'reicon:flag';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:flag-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:flag-2
+     */
     case Flag_2 = 'reicon:flag-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:flag-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:flag-2-filled
+     */
     case Flag_2Filled = 'reicon:flag-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:flag-banner */
@@ -7387,10 +7561,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:folder */
     case Folder = 'reicon:folder';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:folder-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:folder-2
+     */
     case Folder_2 = 'reicon:folder-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:folder-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:folder-2-filled
+     */
     case Folder_2Filled = 'reicon:folder-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:folder-add */
@@ -7819,6 +7999,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:frame6-filled */
     case Frame6Filled = 'reicon:frame6-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:framer */
+    case Framer = 'reicon:framer';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:fridge */
     case Fridge = 'reicon:fridge';
 
@@ -8176,7 +8359,10 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:gemini */
     case Gemini = 'reicon:gemini';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:gemini-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:gemini-filled
+     */
     case GeminiFilled = 'reicon:gemini-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:gemini2 */
@@ -8229,6 +8415,12 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:gift4-filled */
     case Gift4Filled = 'reicon:gift4-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:github */
+    case Github = 'reicon:github';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:gitlab */
+    case Gitlab = 'reicon:gitlab';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:glass */
     case Glass = 'reicon:glass';
@@ -8311,6 +8503,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:globe3-filled */
     case Globe3Filled = 'reicon:globe3-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:gmail */
+    case Gmail = 'reicon:gmail';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:golf */
     case Golf = 'reicon:golf';
 
@@ -8319,6 +8514,24 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:golf-filled */
     case GolfFilled = 'reicon:golf-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:google */
+    case Google = 'reicon:google';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:google-cloud */
+    case GoogleCloud = 'reicon:google-cloud';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:google-drive */
+    case GoogleDrive = 'reicon:google-drive';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:google-maps */
+    case GoogleMaps = 'reicon:google-maps';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:google-pay */
+    case GooglePay = 'reicon:google-pay';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:google-play */
+    case GooglePlay = 'reicon:google-play';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:gps */
     case Gps = 'reicon:gps';
@@ -9091,16 +9304,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:home */
     case Home = 'reicon:home';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:home-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:home-2
+     */
     case Home_2 = 'reicon:home-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:home-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:home-2-filled
+     */
     case Home_2Filled = 'reicon:home-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:home-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:home-3
+     */
     case Home_3 = 'reicon:home-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:home-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:home-3-filled
+     */
     case Home_3Filled = 'reicon:home-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:home-add */
@@ -9336,6 +9561,12 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:hq-filled */
     case HqFilled = 'reicon:hq-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:html5 */
+    case Html5 = 'reicon:html5';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:hugging-face */
+    case HuggingFace = 'reicon:hugging-face';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:icon */
     case Icon = 'reicon:icon';
@@ -9577,7 +9808,10 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:instagram */
     case Instagram = 'reicon:instagram';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:instagram-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:instagram-filled
+     */
     case InstagramFilled = 'reicon:instagram-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:invoice */
@@ -9618,6 +9852,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:italic-square-filled */
     case ItalicSquareFilled = 'reicon:italic-square-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:javascript */
+    case Javascript = 'reicon:javascript';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:judge */
     case Judge = 'reicon:judge';
@@ -9874,10 +10111,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:layers */
     case Layers = 'reicon:layers';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:layers-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:layers-2
+     */
     case Layers_2 = 'reicon:layers-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:layers-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:layers-2-filled
+     */
     case Layers_2Filled = 'reicon:layers-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:layers-alt */
@@ -10003,19 +10246,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:link */
     case Link = 'reicon:link';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:link-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:link-2
+     */
     case Link_2 = 'reicon:link-2';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:link-2-filled */
     case Link_2Filled = 'reicon:link-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:link-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:link-3
+     */
     case Link_3 = 'reicon:link-3';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:link-3-filled */
     case Link_3Filled = 'reicon:link-3-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:link-4 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:link-4
+     */
     case Link_4 = 'reicon:link-4';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:link-4-filled */
@@ -10128,6 +10380,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:link8-filled */
     case Link8Filled = 'reicon:link8-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:linkedin */
+    case Linkedin = 'reicon:linkedin';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:list */
     case List = 'reicon:list';
@@ -10333,10 +10588,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:lock */
     case Lock = 'reicon:lock';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:lock-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:lock-2
+     */
     case Lock_2 = 'reicon:lock-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:lock-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:lock-2-filled
+     */
     case Lock_2Filled = 'reicon:lock-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:lock-circle */
@@ -10441,10 +10702,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:login */
     case Login = 'reicon:login';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:login-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:login-2
+     */
     case Login_2 = 'reicon:login-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:login-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:login-2-filled
+     */
     case Login_2Filled = 'reicon:login-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:login-duotone */
@@ -10486,10 +10753,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:logout */
     case Logout = 'reicon:logout';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:logout-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:logout-2
+     */
     case Logout_2 = 'reicon:logout-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:logout-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:logout-2-filled
+     */
     case Logout_2Filled = 'reicon:logout-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:logout-duotone */
@@ -10624,10 +10897,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:map */
     case Map = 'reicon:map';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:map-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:map-2
+     */
     case Map_2 = 'reicon:map-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:map-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:map-2-filled
+     */
     case Map_2Filled = 'reicon:map-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:map-alt */
@@ -10785,6 +11064,12 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:masks-filled */
     case MasksFilled = 'reicon:masks-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:mastercard */
+    case Mastercard = 'reicon:mastercard';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:mastodon */
+    case Mastodon = 'reicon:mastodon';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:math */
     case Math = 'reicon:math';
@@ -10969,6 +11254,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:meditation2-filled */
     case Meditation2Filled = 'reicon:meditation2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:medium */
+    case Medium = 'reicon:medium';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:meh-circle */
     case MehCircle = 'reicon:meh-circle';
 
@@ -11038,10 +11326,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:menu */
     case Menu = 'reicon:menu';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:menu-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:menu-2
+     */
     case Menu_2 = 'reicon:menu-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:menu-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:menu-2-filled
+     */
     case Menu_2Filled = 'reicon:menu-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:menu-board */
@@ -11248,6 +11542,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:messages4-filled */
     case Messages4Filled = 'reicon:messages4-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:messenger */
+    case Messenger = 'reicon:messenger';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:mic */
     case Mic = 'reicon:mic';
 
@@ -11337,6 +11634,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:microscope-filled */
     case MicroscopeFilled = 'reicon:microscope-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:microsoft */
+    case Microsoft = 'reicon:microsoft';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:milk */
     case Milk = 'reicon:milk';
@@ -11839,10 +12139,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:mouse */
     case Mouse = 'reicon:mouse';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:mouse-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:mouse-2
+     */
     case Mouse_2 = 'reicon:mouse-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:mouse-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:mouse-2-filled
+     */
     case Mouse_2Filled = 'reicon:mouse-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:mouse-circle */
@@ -12094,11 +12400,17 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:mute-filled */
     case MuteFilled = 'reicon:mute-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:netlify */
+    case Netlify = 'reicon:netlify';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:next */
     case Next = 'reicon:next';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:next-filled */
     case NextFilled = 'reicon:next-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:nextjs */
+    case Nextjs = 'reicon:nextjs';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:nightstand */
     case Nightstand = 'reicon:nightstand';
@@ -12135,6 +12447,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:nightstand4-filled */
     case Nightstand4Filled = 'reicon:nightstand4-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:nodejs */
+    case Nodejs = 'reicon:nodejs';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:nodes */
     case Nodes = 'reicon:nodes';
@@ -12334,6 +12649,12 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:notification3-filled */
     case Notification3Filled = 'reicon:notification3-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:notion */
+    case Notion = 'reicon:notion';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:npm */
+    case Npm = 'reicon:npm';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:object-scan */
     case ObjectScan = 'reicon:object-scan';
 
@@ -12372,6 +12693,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:omega-square2-filled */
     case OmegaSquare2Filled = 'reicon:omega-square2-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:openai */
+    case Openai = 'reicon:openai';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:ordered-list */
     case OrderedList = 'reicon:ordered-list';
@@ -12475,7 +12799,10 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:paperclip */
     case Paperclip = 'reicon:paperclip';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:paperclip-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:paperclip-2
+     */
     case Paperclip_2 = 'reicon:paperclip-2';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:paperclip-2-filled */
@@ -12610,6 +12937,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:path2-filled */
     case Path2Filled = 'reicon:path2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:patreon */
+    case Patreon = 'reicon:patreon';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:pause */
     case Pause = 'reicon:pause';
 
@@ -12649,13 +12979,25 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:paw-filled */
     case PawFilled = 'reicon:paw-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:paypal */
+    case Paypal = 'reicon:paypal';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:paytm */
+    case Paytm = 'reicon:paytm';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:pen */
     case Pen = 'reicon:pen';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:pen-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:pen-2
+     */
     case Pen_2 = 'reicon:pen-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:pen-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:pen-2-filled
+     */
     case Pen_2Filled = 'reicon:pen-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:pen-add */
@@ -12831,6 +13173,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:perfume-filled */
     case PerfumeFilled = 'reicon:perfume-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:perplexity */
+    case Perplexity = 'reicon:perplexity';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:personalcard */
     case Personalcard = 'reicon:personalcard';
@@ -13087,6 +13432,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:phone4-filled */
     case Phone4Filled = 'reicon:phone4-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:phonepe */
+    case Phonepe = 'reicon:phonepe';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:picture-frame */
     case PictureFrame = 'reicon:picture-frame';
 
@@ -13272,6 +13620,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:pin2-filled */
     case Pin2Filled = 'reicon:pin2-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:pinterest */
+    case Pinterest = 'reicon:pinterest';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:pip */
     case Pip = 'reicon:pip';
@@ -13777,6 +14128,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:puzzle-piece-filled */
     case PuzzlePieceFilled = 'reicon:puzzle-piece-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:python */
+    case Python = 'reicon:python';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:qr */
     case Qr = 'reicon:qr';
 
@@ -13825,10 +14179,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:radar */
     case Radar = 'reicon:radar';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:radar-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:radar-2
+     */
     case Radar_2 = 'reicon:radar-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:radar-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:radar-2-filled
+     */
     case Radar_2Filled = 'reicon:radar-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:radar-duotone */
@@ -13914,6 +14274,12 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:ranking3-filled */
     case Ranking3Filled = 'reicon:ranking3-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:razorpay */
+    case Razorpay = 'reicon:razorpay';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:react */
+    case React = 'reicon:react';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:receipt */
     case Receipt = 'reicon:receipt';
@@ -14002,10 +14368,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:receive-square */
     case ReceiveSquare = 'reicon:receive-square';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:receive-square-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:receive-square-2
+     */
     case ReceiveSquare_2 = 'reicon:receive-square-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:receive-square-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:receive-square-2-filled
+     */
     case ReceiveSquare_2Filled = 'reicon:receive-square-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:receive-square-duotone */
@@ -14098,6 +14470,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:recovery-convert-filled */
     case RecoveryConvertFilled = 'reicon:recovery-convert-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:reddit */
+    case Reddit = 'reicon:reddit';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:redo */
     case Redo = 'reicon:redo';
 
@@ -14161,10 +14536,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:refresh */
     case Refresh = 'reicon:refresh';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:refresh-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:refresh-2
+     */
     case Refresh_2 = 'reicon:refresh-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:refresh-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:refresh-2-filled
+     */
     case Refresh_2Filled = 'reicon:refresh-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:refresh-circle */
@@ -14557,10 +14938,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:routing */
     case Routing = 'reicon:routing';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:routing-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:routing-2
+     */
     case Routing_2 = 'reicon:routing-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:routing-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:routing-2-filled
+     */
     case Routing_2Filled = 'reicon:routing-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:routing-duotone */
@@ -15643,6 +16030,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:shop5-filled */
     case Shop5Filled = 'reicon:shop5-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:shopify */
+    case Shopify = 'reicon:shopify';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:shopping-bag */
     case ShoppingBag = 'reicon:shopping-bag';
 
@@ -15741,6 +16131,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:signal */
     case Signal = 'reicon:signal';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:signal-brand */
+    case SignalBrand = 'reicon:signal-brand';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:signal-circle */
     case SignalCircle = 'reicon:signal-circle';
@@ -15904,6 +16297,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:skateboarding2-filled */
     case Skateboarding2Filled = 'reicon:skateboarding2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:sketch */
+    case Sketch = 'reicon:sketch';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:skip-next */
     case SkipNext = 'reicon:skip-next';
 
@@ -15930,6 +16326,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:skirt-filled */
     case SkirtFilled = 'reicon:skirt-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:slack */
+    case Slack = 'reicon:slack';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:slash */
     case Slash = 'reicon:slash';
@@ -16192,6 +16591,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:sms-tracking-filled */
     case SmsTrackingFilled = 'reicon:sms-tracking-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:snapchat */
+    case Snapchat = 'reicon:snapchat';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:snowflake */
     case Snowflake = 'reicon:snowflake';
 
@@ -16431,6 +16833,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:speedometer3-filled */
     case Speedometer3Filled = 'reicon:speedometer3-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:spotify */
+    case Spotify = 'reicon:spotify';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:square-arrow-down */
     case SquareArrowDown = 'reicon:square-arrow-down';
@@ -16711,6 +17116,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:ssd2-filled */
     case Ssd2Filled = 'reicon:ssd2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:stack-overflow */
+    case StackOverflow = 'reicon:stack-overflow';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:stack-perspective */
     case StackPerspective = 'reicon:stack-perspective';
 
@@ -16720,7 +17128,10 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:star */
     case Star = 'reicon:star';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:star-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:star-2
+     */
     case Star_2 = 'reicon:star-2';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:star-2-filled */
@@ -17122,6 +17533,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:stretching2-filled */
     case Stretching2Filled = 'reicon:stretching2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:stripe */
+    case Stripe = 'reicon:stripe';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:strongbox */
     case Strongbox = 'reicon:strongbox';
 
@@ -17149,6 +17563,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:subscription-filled */
     case SubscriptionFilled = 'reicon:subscription-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:substack */
+    case Substack = 'reicon:substack';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:subtitle */
     case Subtitle = 'reicon:subtitle';
 
@@ -17167,10 +17584,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:suitcase */
     case Suitcase = 'reicon:suitcase';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:suitcase-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:suitcase-2
+     */
     case Suitcase_2 = 'reicon:suitcase-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:suitcase-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:suitcase-2-filled
+     */
     case Suitcase_2Filled = 'reicon:suitcase-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:suitcase-duotone */
@@ -17200,10 +17623,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:sun */
     case Sun = 'reicon:sun';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:sun-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:sun-2
+     */
     case Sun_2 = 'reicon:sun-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:sun-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:sun-2-filled
+     */
     case Sun_2Filled = 'reicon:sun-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:sun-duotone */
@@ -17259,6 +17688,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:sunset-filled */
     case SunsetFilled = 'reicon:sunset-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:supabase */
+    case Supabase = 'reicon:supabase';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:suspension */
     case Suspension = 'reicon:suspension';
@@ -17317,10 +17749,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:tag */
     case Tag = 'reicon:tag';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:tag-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:tag-2
+     */
     case Tag_2 = 'reicon:tag-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:tag-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:tag-2-filled
+     */
     case Tag_2Filled = 'reicon:tag-2-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:tag-cross */
@@ -17383,6 +17821,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:tags-filled */
     case TagsFilled = 'reicon:tags-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:tailwind-css */
+    case TailwindCss = 'reicon:tailwind-css';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:target */
     case Target = 'reicon:target';
 
@@ -17424,6 +17865,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:teacher-filled */
     case TeacherFilled = 'reicon:teacher-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:telegram */
+    case Telegram = 'reicon:telegram';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:telescope */
     case Telescope = 'reicon:telescope';
@@ -17677,6 +18121,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:thermometer-filled */
     case ThermometerFilled = 'reicon:thermometer-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:threads */
+    case Threads = 'reicon:threads';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:three-d-cube */
     case ThreeDCube = 'reicon:three-d-cube';
 
@@ -17785,10 +18232,16 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:ticket */
     case Ticket = 'reicon:ticket';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:ticket-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:ticket-3
+     */
     case Ticket_3 = 'reicon:ticket-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:ticket-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:ticket-3-filled
+     */
     case Ticket_3Filled = 'reicon:ticket-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:ticket-alt */
@@ -17847,6 +18300,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:ticket3-filled */
     case Ticket3Filled = 'reicon:ticket3-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:tiktok */
+    case Tiktok = 'reicon:tiktok';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:time-back */
     case TimeBack = 'reicon:time-back';
@@ -18307,6 +18763,12 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:twenty-four-hour-support-filled */
     case TwentyFourHourSupportFilled = 'reicon:twenty-four-hour-support-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:twitch */
+    case Twitch = 'reicon:twitch';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:typescript */
+    case Typescript = 'reicon:typescript';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:ufo */
     case Ufo = 'reicon:ufo';
 
@@ -18441,6 +18903,9 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:unread-filled */
     case UnreadFilled = 'reicon:unread-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:upi */
+    case Upi = 'reicon:upi';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:upload */
     case Upload = 'reicon:upload';
@@ -18886,6 +19351,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:vector-square-filled */
     case VectorSquareFilled = 'reicon:vector-square-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:vercel */
+    case Vercel = 'reicon:vercel';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:verified */
     case Verified = 'reicon:verified';
 
@@ -19084,6 +19552,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:virus-filled */
     case VirusFilled = 'reicon:virus-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:visa */
+    case Visa = 'reicon:visa';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:voice-cricle */
     case VoiceCricle = 'reicon:voice-cricle';
 
@@ -19213,6 +19684,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:volume3-filled */
     case Volume3Filled = 'reicon:volume3-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:vs-code */
+    case VsCode = 'reicon:vs-code';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:walk */
     case Walk = 'reicon:walk';
 
@@ -19234,16 +19708,28 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:wallet */
     case Wallet = 'reicon:wallet';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:wallet-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:wallet-2
+     */
     case Wallet_2 = 'reicon:wallet-2';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:wallet-2-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:wallet-2-filled
+     */
     case Wallet_2Filled = 'reicon:wallet-2-filled';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:wallet-3 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:wallet-3
+     */
     case Wallet_3 = 'reicon:wallet-3';
 
-    /** @see https://icones.js.org/collection/reicon?icon=reicon:wallet-3-filled */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/reicon?icon=reicon:wallet-3-filled
+     */
     case Wallet_3Filled = 'reicon:wallet-3-filled';
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:wallet-add */
@@ -19522,6 +20008,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:weight2-filled */
     case Weight2Filled = 'reicon:weight2-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:whatsapp */
+    case Whatsapp = 'reicon:whatsapp';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:wheel */
     case Wheel = 'reicon:wheel';
 
@@ -19732,6 +20221,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:woman-filled */
     case WomanFilled = 'reicon:woman-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:wordpress */
+    case Wordpress = 'reicon:wordpress';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:x */
     case X = 'reicon:x';
 
@@ -19756,6 +20248,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:x-square-filled */
     case XSquareFilled = 'reicon:x-square-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:x-twitter */
+    case XTwitter = 'reicon:x-twitter';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:xmark */
     case Xmark = 'reicon:xmark';
 
@@ -19771,6 +20266,9 @@ enum Reicon: string
     /** @see https://icones.js.org/collection/reicon?icon=reicon:xxx-filled */
     case XxxFilled = 'reicon:xxx-filled';
 
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:youtube */
+    case Youtube = 'reicon:youtube';
+
     /** @see https://icones.js.org/collection/reicon?icon=reicon:zip */
     case Zip = 'reicon:zip';
 
@@ -19779,4 +20277,7 @@ enum Reicon: string
 
     /** @see https://icones.js.org/collection/reicon?icon=reicon:zip-filled */
     case ZipFilled = 'reicon:zip-filled';
+
+    /** @see https://icones.js.org/collection/reicon?icon=reicon:zoom */
+    case Zoom = 'reicon:zoom';
 }

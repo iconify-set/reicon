@@ -47,8 +47,8 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `reicon` |
-| Icons | 6,590 |
-| Deprecated icons | 0 (hidden by Iconify, still rendered) |
+| Icons | 6,572 |
+| Deprecated icons | 90 (hidden by Iconify, still rendered) |
 | Author | [REICON](https://github.com/dqev/reicon) |
 | License | [MIT](https://github.com/dqev/reicon/blob/main/LICENSE) (`MIT`) |
 | Category | UI 24px |
